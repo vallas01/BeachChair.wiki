@@ -21,9 +21,9 @@ Before logging in...
 As the current logged-in user...
 
 * C: I want to be able to create a review.
-* R: I want to see all my reviews on my account page.
-* U: I want to be able to update my reviews from my account page.
-* D: I want to be able to delete my reviews from my account page.
+* R: I want to see my review on my account page.
+* U: I want to be able to update my review from my account page.
+* D: I want to be able to delete my review from my account page.
 
 ## FUTURE CRUD FEATURE
 
