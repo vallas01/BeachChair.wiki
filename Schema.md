@@ -33,6 +33,7 @@
 | user_id | integer | not null, foreign key|
 | text | text | not null |
 | rating | integer | not null |
+| location | string | not null |
 * `user_id` references `users` table
 
 
